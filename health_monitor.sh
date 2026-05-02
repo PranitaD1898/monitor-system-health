@@ -52,3 +52,5 @@ if [ "$ALERT" -eq 0 ]; then
 fi
 
 echo "========================================" >> "$LOG_FILE"
+# --- Email Alert (Future Enhancement) ---
+echo "[$TIMESTAMP] Alert check complete. Email notification can be configured here." >> "$LOG_FILE"
